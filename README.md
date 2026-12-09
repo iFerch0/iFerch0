@@ -1,6 +1,6 @@
 <h1 align="center">¡Hola! 👋 Soy Fernando Rhenals</h1>
 
-<h3 align="center">Ingeniero de Sistemas · Desarrollador Full Stack · Fundador de <a href="https://www.ferchotecnico.com">Fercho Técnico</a></h3>
+<h3 align="center">Ingeniero de Sistemas · Desarrollador Full Stack</h3>
 
 <p align="center">Vue.js · React · TypeScript · Node.js/NestJS · SQL</p>
 
@@ -16,7 +16,7 @@
 
 ## 🧑‍💻 Sobre mí
 
-Soy **Ingeniero de Sistemas** de la Universidad de Córdoba, **Desarrollador Full Stack con foco en Frontend** y fundador de **[Fercho Técnico](https://www.ferchotecnico.com)**, mi emprendimiento de soluciones tecnológicas en Montería. Llevo más de 10 años en el mundo de la tecnología, desde el soporte técnico hasta el desarrollo de software.
+Soy **Ingeniero de Sistemas** de la Universidad de Córdoba, **Desarrollador Full Stack con foco en Frontend**. A través de **[Fercho Técnico](https://www.ferchotecnico.com)** ofrezco desarrollo web y soporte técnico en Montería. Llevo más de 10 años en el mundo de la tecnología, desde el soporte técnico hasta el desarrollo de software.
 
 Como desarrollador he construido y mantenido módulos en producción para plataformas de **retail** y **salud digital**, desde componentes de UI hasta APIs REST, integraciones empresariales y funcionalidades con **IA generativa**.
 
@@ -32,7 +32,7 @@ Además tengo experiencia en analítica de datos en la nube (**Snowflake, AWS**)
 
 ## 💼 Experiencia destacada
 
-**Fundador · [Fercho Técnico](https://www.ferchotecnico.com)** _(Montería)_
+**Servicios tecnológicos · [Fercho Técnico](https://www.ferchotecnico.com)** _(Montería)_
 - **Desarrollo web** para negocios: páginas corporativas, sitios completos y tiendas en línea.
 - **Soporte técnico** presencial y remoto: reparación, mantenimiento, ensamble de PCs y mejoras de hardware (SSD, RAM).
 - **Planes de soporte** mensuales para oficinas y empresas.
