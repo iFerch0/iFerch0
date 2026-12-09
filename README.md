@@ -1,23 +1,97 @@
-Hi 👋, I'm Fernando Rhenals
+<h1 align="center">¡Hola! 👋 Soy Fernando Rhenals</h1>
 
-🚀 Systems Engineer | Junior Developer | Project Manager in progress
+<h3 align="center">Ingeniero de Sistemas · Desarrollador Full Stack · Fundador de <a href="https://www.ferchotecnico.com">Fercho Técnico</a></h3>
 
-I’m a Systems Engineer from Colombia, passionate about building software solutions and constantly expanding my skills.
-Currently focused on web development, backend APIs, and project management, while exploring opportunities to grow in tech.
+<p align="center">Vue.js · React · TypeScript · Node.js/NestJS · SQL</p>
 
-🌍 About Me
+<p align="center">
+  <a href="https://www.ferchotecnico.com" target="_blank"><img src="https://img.shields.io/badge/ferchotecnico.com-Servicios_tecnológicos-0B5FFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="ferchotecnico.com" /></a>
+  <a href="https://www.linkedin.com/in/iferch0" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:rhenalsf@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo" /></a>
+  <img src="https://img.shields.io/badge/Montería,_Colombia-🇨🇴-FCD116?style=for-the-badge" alt="Montería, Colombia" />
+  <img src="https://img.shields.io/badge/Disponible-Abierto_a_oportunidades-2ea44f?style=for-the-badge" alt="Abierto a oportunidades" />
+</p>
 
-📍 Based in Colombia
+---
 
-💻 Check out my portfolio
+## 🧑‍💻 Sobre mí
 
-📫 Reach me at: rhenalsf@gmail.com
+Soy **Ingeniero de Sistemas** de la Universidad de Córdoba, **Desarrollador Full Stack con foco en Frontend** y fundador de **[Fercho Técnico](https://www.ferchotecnico.com)**, mi emprendimiento de soluciones tecnológicas en Montería. Llevo más de 10 años en el mundo de la tecnología, desde el soporte técnico hasta el desarrollo de software.
 
-📚 Currently learning application development and strengthening JavaScript, Node.js, and React
+Como desarrollador he construido y mantenido módulos en producción para plataformas de **retail** y **salud digital**, desde componentes de UI hasta APIs REST, integraciones empresariales y funcionalidades con **IA generativa**.
 
-🤝 Open to collaboration on innovative and challenging projects
+Además tengo experiencia en analítica de datos en la nube (**Snowflake, AWS**), parametrización de plataformas **low-code** para el sector financiero y **gestión ágil de proyectos**. Eso me permite entender el producto de punta a punta y hablar claro tanto con el equipo técnico como con el de negocio.
 
-🛠️ Skills
-<p align="left"> <a href="https://www.oracle.com/java/" target="_blank"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/java-colored.svg" width="36" height="36" alt="Java" /></a> <a href="https://isocpp.org/" target="_blank"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/cplusplus-colored.svg" width="36" height="36" alt="C++" /></a> <a href="https://www.php.net/" target="_blank"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/php-colored.svg" width="36" height="36" alt="PHP" /></a> <a href="https://www.python.org/" target="_blank"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python" /></a> <a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" /></a> <a href="https://www.w3.org/TR/CSS/#css" target="_blank"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" height="36" alt="CSS3" /></a> <a href="https://www.mysql.com/" target="_blank"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" width="36" height="36" alt="MySQL" /></a> <a href="https://www.postgresql.org/" target="_blank"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg" width="36" height="36" alt="PostgreSQL" /></a> <a href="https://dotnet.microsoft.com/" target="_blank"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/dot-net-colored.svg" width="36" height="36" alt=".NET" /></a> </p>
-🌐 Socials
-<p align="left"> <a href="https://discord.com/users/iferch0" target="_blank"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg" width="32" height="32" /></a> <a href="https://www.facebook.com/iferch0" target="_blank"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook.svg" width="32" height="32" /></a> <a href="https://github.com/iferch0" target="_blank"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /></a> <a href="https://www.instagram.com/iferch0" target="_blank"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" width="32" height="32" /></a> <a href="https://www.linkedin.com/in/iferch0" target="_blank"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /></a> <a href="https://www.twitter.com/iferch0" target="_blank"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" width="32" height="32" /></a> </p>
+- 🔭 Recientemente trabajé en un **CMS empresarial**, un **portal B2B de proveedores** y una **plataforma de telemedicina multi-tenant**
+- 🌱 Ahora mismo estoy profundizando en **arquitectura frontend**, **NestJS** y **gestión de proyectos ágiles**
+- 🤝 Me interesa colaborar en proyectos web, SaaS y productos con IA aplicada
+- 🌐 ¿Necesitas una página web o soporte técnico? Visita **[www.ferchotecnico.com](https://www.ferchotecnico.com)**
+- 📫 Escríbeme a **rhenalsf@gmail.com** o por [LinkedIn](https://www.linkedin.com/in/iferch0)
+
+---
+
+## 💼 Experiencia destacada
+
+**Fundador · [Fercho Técnico](https://www.ferchotecnico.com)** _(Montería)_
+- **Desarrollo web** para negocios: páginas corporativas, sitios completos y tiendas en línea.
+- **Soporte técnico** presencial y remoto: reparación, mantenimiento, ensamble de PCs y mejoras de hardware (SSD, RAM).
+- **Planes de soporte** mensuales para oficinas y empresas.
+- Más de **500 equipos reparados** y calificación de **5.0 en Google**.
+
+**Desarrollador Full Stack · Cooweb** _(remoto · jul 2025 – jul 2026)_
+- **Kraken 2 — CMS empresarial para Farmatodo:** nuevas funcionalidades, integración de APIs y mejora continua. `React` `Node.js` `SQL` `GCP`
+- **TeleMed — Telemedicina multi-tenant:** módulos clínicos, videollamadas y **triage médico con IA**. `Next.js` `NestJS` `PostgreSQL` `Prisma` `Gemini AI` `Docker`
+- **Portal Aliados Farmatodo — Plataforma B2B de proveedores** (Colombia, Venezuela y Argentina): integraciones empresariales y automatización de procesos. `Vue.js` `Firebase` `Oracle RMS` `JWT`
+
+**Technical Implementator · Simetrik** _(remoto · dic 2022 – jun 2023)_
+- Configuré soluciones de conciliación contable low-code para clientes del sector financiero.
+- Optimicé consultas en **Snowflake** y automaticé procesos con **AWS**: más del **95 %** de respuesta técnica y menos de **1 hora** de tiempo promedio de atención.
+
+**Auxiliar de Ingeniería de Sistemas · Datasistemas** _(Montería · abr 2022 – dic 2022)_
+- Más de **100 mejoras funcionales** en una plataforma educativa en CakePHP y más de **50 fallos críticos** resueltos en MySQL.
+
+---
+
+## 🛠️ Stack tecnológico
+
+**Frontend**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=vue,react,nextjs,ts,js,html,css,tailwind,vite" alt="Frontend" />
+</p>
+
+**Backend y bases de datos**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,prisma,php,laravel,postgres,mysql,mongodb,firebase" alt="Backend y bases de datos" />
+</p>
+
+**Cloud, DevOps y móvil**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=gcp,aws,docker,githubactions,git,linux,flutter" alt="Cloud, DevOps y móvil" />
+</p>
+
+También he trabajado con **Oracle**, **Snowflake**, **SonarQube**, **Form.io**, administración de **VPS** e integración de IA (**Gemini, Claude, GPT, DeepSeek**).
+
+---
+
+## 🚀 Proyectos personales
+
+| Proyecto | Descripción | Tecnologías |
+|---|---|---|
+| **Técnico a tu alcance** | App tipo marketplace que conecta clientes con técnicos, con modelo de usuario dual (cliente/técnico) | Flutter · Clean Architecture |
+| **Ruta 11** | Landing page para una plataforma educativa | Laravel 12 · Blade · Tailwind · Alpine.js |
+
+---
+
+## 🎓 Formación
+
+- **Ingeniero de Sistemas** — Universidad de Córdoba
+- **Diplomado en Hacking Ético y Seguridad Informática** — Universidad de Córdoba
+- **Técnico en Análisis y Programación de Sistemas** — CSA
+- Cursos en **Project Management, Gestión de Equipos Ágiles y Agile Delivery** — Platzi, 2025
+
+---
+
+<p align="center">⭐ ¿Te gustó algo de lo que hago? ¡Hablemos! ⭐</p>
